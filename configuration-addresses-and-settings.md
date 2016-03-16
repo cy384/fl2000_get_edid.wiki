@@ -30,6 +30,7 @@ monitor attachment or some other type of status? read-only? always checked first
 * e1 a6 17 b0
 
 ## 32772
+slightly flickering unchanging noise-like pattern across top of screen if not set
 * 00 00 00 00 initial state
 * 9c 23 10 00 read
 * 1c 03 10 00 write
@@ -38,7 +39,7 @@ monitor attachment or some other type of status? read-only? always checked first
 * 10 03 10 00
 
 ## 32776
-resolution related?
+resolution related? frequency related? image somewhat scrambled, flickers, and wrong aspect ratio if unset
 * 00 00 00 00 initial state?
 * 20 04 20 03 write, 800x600
 
@@ -47,6 +48,7 @@ resolution related?
 * d9 00 80 00 write
 
 ## 32784
+image flickers/has wrong resolultion/frequency if unset
 * 00 00 00 00 initial state?
 * 74 02 58 02 write
 
