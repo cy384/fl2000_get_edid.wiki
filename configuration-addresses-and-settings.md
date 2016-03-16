@@ -81,7 +81,7 @@ almost certainly resolution
 * 06 61 59 00 1920x1080?
 
 ## 32828
-video output enable/configuration? resolution? timings?
+video output enable/configuration? resolution? timings? image flickers across top of screen if not set
 * 4d 08 01 e0 initial state
 * 4d 08 01 e4 written out
 * 4d 08 01 c4 written later
