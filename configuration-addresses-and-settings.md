@@ -101,7 +101,7 @@ video output enable/configuration? resolution? timings?
 * 04 80 1e 00 written later
 * 04 80 7d 28 800x600?
 * 04 80 fd 7f 1920x1080?
-* 4d 80 bc 0b disable?
+* 4d 80 bc 0b definitely seems to end video output
 
 ## 32868
 * 18 01 18 31 initial state
