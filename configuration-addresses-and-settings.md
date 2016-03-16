@@ -75,9 +75,9 @@ loop until done:
 * d0 ?? 00 50 -> 32800, where ?? is the offset last used
 
 ## 32812
-resolution?
-* 19 61 3f 00 initial state
-* 10 62 7f 00 first write out (800x600?)
+almost certainly resolution
+* 19 61 3f 00 initial state 720x576 38hz?
+* 10 62 7f 00 800x600 60hz?
 * 06 61 59 00 1920x1080?
 
 ## 32828
