@@ -33,12 +33,14 @@ monitor attachment or some other type of status? read-only? always checked first
 * 00 00 00 00 initial state
 * 9c 23 10 00 read
 * 1c 03 10 00 write
-* 9d 03 10 81 write
 * 9d 03 10 81 write, active state?
+* e1 00 00 00
+* 10 03 10 00
 
 ## 32776
+resolution related?
 * 00 00 00 00 initial state?
-* 20 04 20 03 write
+* 20 04 20 03 write, 800x600
 
 ## 32780
 * 00 00 00 00 initial state?
@@ -49,8 +51,9 @@ monitor attachment or some other type of status? read-only? always checked first
 * 74 02 58 02 write
 
 ## 32788
+display timings? flicker?
 * 00 00 00 00 initial state?
-* 1c 00 c4 01 write
+* 1c 00 c4 01 write, 800x600 60hz?
 
 ## 32796
 * 00 00 00 00 initial state?
@@ -72,14 +75,17 @@ loop until done:
 * d0 ?? 00 50 -> 32800, where ?? is the offset last used
 
 ## 32812
+resolution?
 * 19 61 3f 00 initial state
-* 10 62 7f 00 first write out
+* 10 62 7f 00 first write out (800x600?)
+* 06 61 59 00 1920x1080?
 
 ## 32828
+video output enable/configuration? resolution? timings?
 * 4d 08 01 e0 initial state
 * 4d 08 01 e4 written out
 * 4d 08 01 c4 written later
-* 4d 08 01 d4 written later; active state?
+* 4d 08 01 d4 written later; 800x600?
 
 ## 32832
 * 4d 08 01 e0 initial state
@@ -88,10 +94,13 @@ loop until done:
 * 4d 08 01 e0 initial state
 
 ## 32840
+video output enable/configuration? resolution? timings?
 * 04 00 00 00 initial state
 * 04 80 00 00 written out
 * 04 00 1e 00 read later
 * 04 80 1e 00 written later
+* 04 80 7d 28 800x600?
+* 04 80 fd 7f 1920x1080?
 
 ## 32868
 * 18 01 18 31 initial state
