@@ -85,7 +85,7 @@ video output enable/configuration? resolution? timings?
 * 4d 08 01 e0 initial state
 * 4d 08 01 e4 written out
 * 4d 08 01 c4 written later
-* 4d 08 01 d4 written later; 800x600?
+* 4d 08 01 d4 written later; 800x600? disable?
 
 ## 32832
 * 4d 08 01 e0 initial state
@@ -101,6 +101,7 @@ video output enable/configuration? resolution? timings?
 * 04 80 1e 00 written later
 * 04 80 7d 28 800x600?
 * 04 80 fd 7f 1920x1080?
+* 4d 80 bc 0b disable?
 
 ## 32868
 * 18 01 18 31 initial state
