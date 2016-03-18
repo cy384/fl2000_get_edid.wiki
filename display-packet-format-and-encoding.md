@@ -1,5 +1,7 @@
 it's unclear what bit depth, type of compression (lossless, lossy), and pixel format(s) are used.  supposedly the device supports 24 bit output.
 
+it seems like you don't need to send any of the ??? packets after doing the minimum config packets and before sending your image.
+
 maqulainen says:
 
 * 20480 + 20480 + 14076 = 55036 bytes as a "frame" or "tile" or whatever
