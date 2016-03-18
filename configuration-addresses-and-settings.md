@@ -6,10 +6,11 @@ so far, it seems like the absolute minimum configuration you need to do for 800x
 * 20 04 20 03 -> 32776
 * 74 02 58 02 -> 32784
 * 00 00 00 00 -> 32796
+* 85 40 18 04 -> 112
 
 
 ## 112
-always last? something about power or enable/disable?
+always last? something about power or enable/disable? stuff looks messed but recognizable without it (sometimes?)
 
 * 85 40 18 04 most common, active state?
 * 85 60 00 04 initial state
