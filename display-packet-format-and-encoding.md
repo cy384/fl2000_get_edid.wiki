@@ -7,7 +7,7 @@ so far, I can display pixels by writing out pairs of bytes, as follows:
 * `[green][green][green][blue][blue][blue][blue][blue]` (lower 3 green bits, 5 blue bits)
 * `[???][red][red][red][red][red][green][green]` (command bit, 5 red bits, higher two green bits)
 
-setting the first bit of the second byte in each pair seems to switch into a command mode or something for that pair
+setting the first bit of the second byte in each pair to 0 seems to switch into a command mode or something for that pair
 
 after writing out a bunch of bytes, send an empty packet which apparently signals a finished frame
 
