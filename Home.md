@@ -1,5 +1,5 @@
 # notes on reverse engineering FL2000 devices
-current state of the art: read EDID, bring up display, show almost correct images on the display
+current state of the art: read EDID, bring up display in 800x600 60Hz, write 15 bit RGB pixels to screen, shut down display when done
 
 ## people/code working on this
 * [cy384](http://www.cy384.com/projects/fl2000dx-driver.html)
