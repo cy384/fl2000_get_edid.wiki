@@ -4,8 +4,8 @@ it seems like you don't need to send any of the ??? packets after doing the mini
 
 so far, I can display pixels by writing out pairs of bytes, as follows:
 
-* [green][green][green][blue][blue][blue][blue][blue] (lower 3 green bits, 5 blue bits)
-* [???][red][red][red][red][red][green][green] (command bit, 5 red bits, higher two green bits)
+* `[green][green][green][blue][blue][blue][blue][blue]` (lower 3 green bits, 5 blue bits)
+* `[???][red][red][red][red][red][green][green]` (command bit, 5 red bits, higher two green bits)
 
 setting the first bit of the second byte in each pair seems to switch into a command mode or something for that pair
 
