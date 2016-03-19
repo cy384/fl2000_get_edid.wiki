@@ -11,6 +11,8 @@ setting the first bit of the second byte in each pair to 0 seems to switch into 
 
 after writing out a bunch of bytes, send an empty packet which apparently signals a finished frame
 
+a full frame is therefore 46 packets of 20480 bytes, one packet of 17920, and one empty packet
+
 maqulainen says:
 
 * 20480 + 20480 + 14076 = 55036 bytes as a "frame" or "tile" or whatever
