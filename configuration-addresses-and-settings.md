@@ -8,6 +8,7 @@ so far, it seems like the absolute minimum configuration you need to do for 800x
 * 00 00 00 00 -> 32796
 * 85 40 18 04 -> 112
 
+and then to turn off video output, 4d 80 bc 0b -> 32840
 
 ## 112
 always last? something about power or enable/disable? stuff looks messed but recognizable without it (sometimes?)
